@@ -1,6 +1,6 @@
 # ChatGPT Multi-Account
 
-[English](README.md)
+[English](README.md) · [설치 사이트](https://lgyethan.github.io/chatgpt-multi-account/ko.html)
 
 평소 쓰는 ChatGPT와 두 번째 계정을 별도 앱 창에서 함께 사용하는 커뮤니티 프로젝트입니다. 개인, 학교, 업무용 계정에 사용할 수 있습니다.
 
