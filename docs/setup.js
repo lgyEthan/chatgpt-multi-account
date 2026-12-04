@@ -2,7 +2,7 @@ const links = [...document.querySelectorAll(".platforms [data-guide]")];
 const guides = [...document.querySelectorAll(".guide")];
 
 function selectGuide(id) {
-  const selectedId = guides.some(guide => guide.id === id) ? id : "safari";
+  const selectedId = guides.some(guide => guide.id === id) ? id : "chrome";
 
   for (const guide of guides) {
     guide.hidden = guide.id !== selectedId;
@@ -18,7 +18,11 @@ function selectGuide(id) {
 }
 
 function selectGuideFromHash() {
-  selectGuide(location.hash.slice(1));
+  const id = location.hash.slice(1);
+  selectGuide(id);
+  if (id === "safari") {
+    document.getElementById("safari").open = true;
+  }
 }
 
 for (const link of links) {
@@ -35,23 +39,3 @@ for (const link of links) {
 
 window.addEventListener("hashchange", selectGuideFromHash);
 selectGuideFromHash();
-
-const copyButton = document.querySelector("[data-copy]");
-const appName = document.getElementById(copyButton.dataset.copy);
-const copyStatus = document.querySelector(".copy-status");
-
-copyButton.hidden = false;
-copyButton.addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText(appName.textContent);
-    copyStatus.textContent = copyButton.dataset.success;
-  } catch {
-    // The name remains selectable on file:// and when clipboard access is denied.
-    const selection = window.getSelection();
-    const range = document.createRange();
-    range.selectNodeContents(appName);
-    selection.removeAllRanges();
-    selection.addRange(range);
-    copyStatus.textContent = copyButton.dataset.fallback;
-  }
-});

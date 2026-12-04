@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Set up a separate ChatGPT desktop web app for a second account using Safari, Edge, or Chrome.">
+  <meta name="description" content="Set up a separate ChatGPT desktop web app for a second account using Chrome on Mac or Windows, or Edge on Windows.">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#f5f7f5">
   <title>ChatGPT Second Account · Desktop setup</title>
@@ -46,37 +46,38 @@
     <section id="setup" class="setup" aria-labelledby="setup-title">
       <h2 id="setup-title">Install on your computer</h2>
       <nav class="platforms" aria-label="Choose a browser">
-        <a href="#safari" data-guide="safari"><span>Safari</span> <small>Mac</small></a>
+        <a href="#chrome" data-guide="chrome"><span>Chrome</span> <small>Mac and Windows</small></a>
         <a href="#edge" data-guide="edge"><span>Edge</span> <small>Windows</small></a>
-        <a href="#chrome" data-guide="chrome"><span>Chrome</span> <small>Windows</small></a>
       </nav>
 
       <div class="setup-grid">
         <div class="guides">
-          <section id="safari" class="guide" aria-labelledby="safari-title">
-            <h3 id="safari-title">Safari on Mac</h3>
-            <p class="requirement">macOS Sonoma 14 or later</p>
+          <section id="chrome" class="guide" aria-labelledby="chrome-title">
+            <h3 id="chrome-title">Google Chrome on Mac and Windows</h3>
+            <p class="requirement">Keep Chrome installed and use a separate Chrome profile for your second account.</p>
             <ol class="steps">
               <li>
-                <strong>Open ChatGPT in Safari</strong>
-                <p>Use a regular Safari window and go to <a href="https://chatgpt.com/" target="_blank" rel="noopener">chatgpt.com</a>.</p>
-                <p>If ChatGPT is already signed in to your usual account in Safari, open ChatGPT from a <a href="https://support.apple.com/en-gb/105100">new Safari profile</a>. Safari can copy the current sign-in when it creates the app.</p>
+                <strong>Create a Chrome profile</strong>
+                <p>In Chrome’s profile menu, choose <b>Add Chrome profile</b>. Use the new profile window for the rest of the setup.</p>
               </li>
               <li>
-                <strong>Add ChatGPT to the Dock</strong>
-                <p>With ChatGPT open, choose <b>File → Add to Dock</b>. Enter a name so you can tell the apps apart, then click <b>Add</b>.</p>
-                <div class="copy-row">
-                  <code id="app-name">ChatGPT Second Account</code>
-                  <button type="button" data-copy="app-name" data-success="App name copied." data-fallback="App name selected. Press Command+C or Ctrl+C to copy." hidden>Copy name</button>
-                </div>
-                <p class="copy-status" role="status"></p>
+                <strong>Install ChatGPT in the new profile</strong>
+                <p>Type <b>chatgpt.com</b> in the new window, sign in to your second account, and click <b>Install ChatGPT</b> in the address bar. You can also use <b>⋮ → Cast, save, and share → Install ChatGPT</b> or <b>Install page as app</b>.</p>
               </li>
               <li>
-                <strong>Open the app and sign in</strong>
-                <p>Open it from the Dock or Spotlight and sign in to your second account.</p>
+                <strong>Keep external links in the browser</strong>
+                <p>In the same profile, open <code>chrome://apps</code>. Right-click <b>ChatGPT</b>, choose <b>App settings</b>, and select <b>Open in Chrome browser</b> under <b>Opening supported links</b>.</p>
+              </li>
+              <li>
+                <strong>Open the app</strong>
+                <p>Start it from the Dock on Mac, the Start menu on Windows, or <code>chrome://apps</code> in your second profile.</p>
               </li>
             </ol>
-            <a class="source" href="https://support.apple.com/en-gb/104996">Apple’s Safari web app guide</a>
+            <div class="sources">
+              <a class="source" href="https://support.google.com/chrome/answer/2364824?hl=en">Chrome profiles</a>
+              <a class="source" href="https://support.google.com/chrome/answer/9658361?hl=en">Chrome web apps</a>
+              <a class="source" href="https://developer.chrome.com/docs/capabilities/pwa-navigation-management">Chrome link handling</a>
+            </div>
           </section>
 
           <section id="edge" class="guide" aria-labelledby="edge-title">
@@ -102,28 +103,6 @@
             </div>
           </section>
 
-          <section id="chrome" class="guide" aria-labelledby="chrome-title">
-            <h3 id="chrome-title">Google Chrome on Windows</h3>
-            <p class="requirement">Use a separate Chrome profile for your second account.</p>
-            <ol class="steps">
-              <li>
-                <strong>Create a Chrome profile</strong>
-                <p>Open the profile menu and choose <b>Add Chrome profile</b>. Use the new profile window for the rest of the setup.</p>
-              </li>
-              <li>
-                <strong>Sign in to your second account</strong>
-                <p>In the new Chrome window, type <b>chatgpt.com</b> in the address bar and sign in.</p>
-              </li>
-              <li>
-                <strong>Install the page as an app</strong>
-                <p>In Chrome, choose <b>⋮ → Cast, save, and share → Install page as app</b>. Confirm and open it from Start or <code>chrome://apps</code> in the same profile.</p>
-              </li>
-            </ol>
-            <div class="sources">
-              <a class="source" href="https://support.google.com/chrome/answer/2364824?hl=en">Chrome profiles</a>
-              <a class="source" href="https://support.google.com/chrome/answer/9658361?hl=en">Chrome web apps</a>
-            </div>
-          </section>
         </div>
 
         <aside class="setup-aside">
@@ -132,12 +111,18 @@
             <ul role="list">
               <li>Open your usual ChatGPT and the new app side by side. Check the account shown in each window.</li>
               <li>Close and reopen the new app to confirm it opens on your second account.</li>
+              <li>If your usual desktop app has a billing link, check that it opens in a regular browser tab and verify the account shown there.</li>
             </ul>
           </section>
           <section class="sign-in" aria-labelledby="sign-in-title">
             <h3 id="sign-in-title">Where you sign in</h3>
-            <p>Sign in on <b>chatgpt.com</b> using your usual account method. Your browser or browser profile stores the session on your computer.</p>
+            <p>Sign in on <b>chatgpt.com</b> using your usual account method. The profile you install the app in stores the session on your computer.</p>
           </section>
+          <details id="safari" class="sign-in">
+            <summary>Moving from a Safari web app?</summary>
+            <p>After you confirm the second account in Chrome, quit the old Safari web app and move it to the Trash from your home folder’s Applications folder. macOS can send external ChatGPT links to it while it is installed.</p>
+            <p><a class="source" href="https://support.apple.com/en-gb/104996">Apple’s Safari web app guide</a></p>
+          </details>
         </aside>
       </div>
     </section>

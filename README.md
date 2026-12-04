@@ -8,41 +8,34 @@ Keep a second ChatGPT account in its own app window alongside your usual account
 
 | Track | Status | Scope |
 | --- | --- | --- |
-| [Browser web app](#install-the-browser-web-app) | Available | Safari on macOS, or Edge and Chrome on Windows |
+| [Browser web app](#install-the-browser-web-app) | Available | Chrome on macOS and Windows, or Edge on Windows |
 | [Desktop app duplication](#desktop-app-duplication-planned) | Planned | Separate ChatGPT desktop app instances on macOS, including Codex |
 
 ## Install the browser web app
 
-Each person creates a web app on their own computer and signs in directly on the official ChatGPT website.
+Each person creates a web app on their own computer and signs in directly on the official ChatGPT website. Keep the browser used to install the app on that computer.
 
-### macOS
+### Chrome on macOS and Windows
 
-Requires macOS Sonoma 14 or later.
+1. In Chrome’s profile menu, choose **Add Chrome profile**. Create a separate profile for your second account and use that profile window for the remaining steps. [Chrome profiles](https://support.google.com/chrome/answer/2364824?hl=en)
+2. In the new profile, open [ChatGPT](https://chatgpt.com/) and sign in to your second account.
+3. Click **Install ChatGPT** in the address bar. You can also use **⋮ → Cast, save, and share → Install ChatGPT** or **Install page as app**, depending on the Chrome version. [Chrome web apps](https://support.google.com/chrome/answer/9658361?hl=en)
+4. In the same profile, open `chrome://apps`. Right-click **ChatGPT**, choose **App settings**, and under **Opening supported links**, select **Open in Chrome browser**. This keeps links such as personal billing in a regular browser tab. [Chrome link handling](https://developer.chrome.com/docs/capabilities/pwa-navigation-management)
+5. Launch the app from the Dock on macOS, the Start menu on Windows, or `chrome://apps` in the second profile.
 
-1. Open [ChatGPT](https://chatgpt.com/) in a regular Safari window. If you already use your usual ChatGPT account in Safari, open the site in a [new Safari profile](https://support.apple.com/en-gb/105100).
-2. In the menu bar, choose **File → Add to Dock**. Name the app `ChatGPT Second Account`, `ChatGPT_USYD`, or another name you will recognize, and click **Add**.
-3. Open the app from the Dock or Spotlight and sign in with your second account.
+### Moving from a Safari web app on macOS
 
-Safari can copy the site's current sign-in when it creates the app. Starting from a fresh Safari profile prevents your usual account's cookies from being copied. After creation, Safari and the web app keep separate site data. [Apple Support](https://support.apple.com/en-gb/104996) · [WebKit](https://webkit.org/blog/14445/webkit-features-in-safari-17-0/)
+Sign in once in the new Chrome app and check the account. Then quit the old Safari web app and move it from your home folder’s Applications folder to the Trash. macOS can route external links for `chatgpt.com` to a Safari web app while it is installed. [Apple’s Safari web app guide](https://support.apple.com/en-gb/104996) · [WebKit link behavior](https://webkit.org/blog/15865/webkit-features-in-safari-18-0/#opening-links)
 
-Safari creates the web app locally through its built-in feature, so this setup requires no Apple notarization. [Apple Support](https://support.apple.com/en-gb/104996) · [Apple Developer](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution)
+### Microsoft Edge on Windows
 
-### Windows
-
-Use Microsoft Edge or Google Chrome.
-
-1. Open the browser's profile menu and create a separate profile for your second account. Use that profile for the remaining steps. [Edge profile setup](https://support.microsoft.com/en-us/edge/sign-in-and-create-multiple-profiles-in-microsoft-edge) · [Chrome profile setup](https://support.google.com/chrome/answer/2364824?hl=en)
+1. Open Edge’s profile menu and create a separate profile for your second account. Use that profile for the remaining steps. [Edge profiles](https://support.microsoft.com/en-us/edge/sign-in-and-create-multiple-profiles-in-microsoft-edge)
 2. In the new profile window, type `chatgpt.com` in the address bar and sign in with your second account.
-3. Install the page as an app using the browser menu.
-   - **Edge** → **… → More tools → Apps → Install this site as an app**. [Microsoft Support](https://support.microsoft.com/en-us/edge/install-manage-or-uninstall-apps-in-microsoft-edge)
-   - **Chrome** → **⋮ → Cast, save, and share → Install page as app**. [Google Chrome Help](https://support.google.com/chrome/answer/9658361?hl=en)
-4. Open the app from the Start menu. You can also pin it to the taskbar.
-
-The new browser profile keeps the second account's session separate on Windows.
+3. Choose **… → More tools → Apps → Install this site as an app**, then launch it from the Start menu or pin it to the taskbar. [Edge web apps](https://support.microsoft.com/en-us/edge/install-manage-or-uninstall-apps-in-microsoft-edge)
 
 ### Check the setup
 
-Open the new app and your usual ChatGPT window side by side. Check the account shown in each window, then close and reopen the new app to confirm that it still opens on your second account. If a session expires, sign in again using that account's usual sign-in method.
+Open the new app and your usual ChatGPT window side by side. Check the account in each window, then close and reopen the new app to confirm it still opens on your second account. If the desktop app has a billing link, check that it opens in a regular browser tab and verify the account shown there.
 
 ## Desktop app duplication (planned)
 

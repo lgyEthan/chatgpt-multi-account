@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Safari, Edge 또는 Chrome에서 두 번째 ChatGPT 계정을 위한 데스크톱 웹 앱을 만드세요.">
+  <meta name="description" content="Mac과 Windows의 Chrome 또는 Windows의 Edge에서 두 번째 ChatGPT 계정용 데스크톱 웹 앱을 만드세요.">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#f5f7f5">
   <title>ChatGPT 두 번째 계정 · 데스크톱 설치</title>
@@ -46,37 +46,38 @@
     <section id="setup" class="setup" aria-labelledby="setup-title">
       <h2 id="setup-title">내 컴퓨터에 설치하기</h2>
       <nav class="platforms" aria-label="설치할 브라우저 선택">
-        <a href="#safari" data-guide="safari"><span>Safari</span> <small>Mac</small></a>
+        <a href="#chrome" data-guide="chrome"><span>Chrome</span> <small>Mac·Windows</small></a>
         <a href="#edge" data-guide="edge"><span>Edge</span> <small>Windows</small></a>
-        <a href="#chrome" data-guide="chrome"><span>Chrome</span> <small>Windows</small></a>
       </nav>
 
       <div class="setup-grid">
         <div class="guides">
-          <section id="safari" class="guide" aria-labelledby="safari-title">
-            <h3 id="safari-title">Mac에서 Safari 사용</h3>
-            <p class="requirement">macOS Sonoma 14 이상</p>
+          <section id="chrome" class="guide" aria-labelledby="chrome-title">
+            <h3 id="chrome-title">Mac·Windows에서 Google Chrome 사용</h3>
+            <p class="requirement">Chrome이 설치된 상태에서 두 번째 계정 전용 프로필을 사용하세요.</p>
             <ol class="steps">
               <li>
-                <strong>Safari로 ChatGPT 열기</strong>
-                <p>일반 Safari 창에서 <a href="https://chatgpt.com/" target="_blank" rel="noopener">chatgpt.com</a>을 여세요.</p>
-                <p>Safari에서 이미 평소 계정에 로그인돼 있다면 <a href="https://support.apple.com/ko-kr/105100">새 Safari 프로필</a>에서 ChatGPT를 여세요. Safari가 앱을 만들 때 현재 로그인 상태를 복사할 수 있어요.</p>
+                <strong>Chrome 프로필 만들기</strong>
+                <p>Chrome의 프로필 메뉴에서 <b>Chrome 프로필 추가</b>를 선택하세요. 다음 단계는 새 프로필 창에서 진행하세요.</p>
               </li>
               <li>
-                <strong>ChatGPT를 Dock에 추가하기</strong>
-                <p>ChatGPT 페이지를 연 상태에서 <b>파일 → Dock에 추가</b>를 선택하세요. 구별하기 쉬운 이름을 입력하고 <b>추가</b>를 누르세요.</p>
-                <div class="copy-row">
-                  <code id="app-name">ChatGPT Second Account</code>
-                  <button type="button" data-copy="app-name" data-success="앱 이름을 복사했어요." data-fallback="앱 이름을 선택했어요. Command+C 또는 Ctrl+C로 복사하세요." hidden>이름 복사</button>
-                </div>
-                <p class="copy-status" role="status"></p>
+                <strong>새 프로필에 ChatGPT 설치하기</strong>
+                <p>새 창에서 <b>chatgpt.com</b>을 열고 두 번째 계정으로 로그인한 뒤 주소창의 <b>ChatGPT 설치</b>를 누르세요. <b>⋮ → 전송, 저장 및 공유 → ChatGPT 설치</b> 또는 <b>페이지를 앱으로 설치</b>를 사용할 수도 있어요.</p>
               </li>
               <li>
-                <strong>새 앱에서 로그인하기</strong>
-                <p>Dock이나 Spotlight에서 새 앱을 열고 두 번째 계정으로 로그인하세요.</p>
+                <strong>외부 링크를 일반 브라우저에서 열기</strong>
+                <p>같은 프로필에서 <code>chrome://apps</code>를 열고 <b>ChatGPT</b>를 오른쪽 클릭하세요. <b>앱 설정 → 지원되는 링크 열기 → Chrome 브라우저에서 열기</b>를 선택하세요.</p>
+              </li>
+              <li>
+                <strong>새 앱 열기</strong>
+                <p>Mac의 Dock, Windows의 시작 메뉴 또는 두 번째 프로필의 <code>chrome://apps</code>에서 앱을 여세요.</p>
               </li>
             </ol>
-            <a class="source" href="https://support.apple.com/ko-kr/104996">Apple의 Safari 웹 앱 안내</a>
+            <div class="sources">
+              <a class="source" href="https://support.google.com/chrome/answer/2364824?hl=ko">Chrome 프로필 안내</a>
+              <a class="source" href="https://support.google.com/chrome/answer/9658361?hl=ko">Chrome 웹 앱 안내</a>
+              <a class="source" href="https://developer.chrome.com/docs/capabilities/pwa-navigation-management">Chrome 링크 처리 안내</a>
+            </div>
           </section>
 
           <section id="edge" class="guide" aria-labelledby="edge-title">
@@ -102,28 +103,6 @@
             </div>
           </section>
 
-          <section id="chrome" class="guide" aria-labelledby="chrome-title">
-            <h3 id="chrome-title">Windows에서 Google Chrome 사용</h3>
-            <p class="requirement">두 번째 계정에는 별도의 Chrome 프로필을 사용하세요.</p>
-            <ol class="steps">
-              <li>
-                <strong>Chrome 프로필 만들기</strong>
-                <p>프로필 메뉴에서 <b>Chrome 프로필 추가</b>를 선택하세요. 다음 단계는 새 프로필 창에서 진행하세요.</p>
-              </li>
-              <li>
-                <strong>두 번째 계정으로 로그인하기</strong>
-                <p>새 Chrome 창의 주소 막대에 <b>chatgpt.com</b>을 입력하고 로그인하세요.</p>
-              </li>
-              <li>
-                <strong>페이지를 앱으로 설치하기</strong>
-                <p>Chrome 메뉴에서 <b>⋮ → 전송, 저장 및 공유 → 페이지를 앱으로 설치</b>를 선택하세요. 설치한 뒤 시작 메뉴나 같은 프로필의 <code>chrome://apps</code>에서 여세요.</p>
-              </li>
-            </ol>
-            <div class="sources">
-              <a class="source" href="https://support.google.com/chrome/answer/2364824?hl=ko">Chrome 프로필 안내</a>
-              <a class="source" href="https://support.google.com/chrome/answer/9658361?hl=ko">Chrome 웹 앱 안내</a>
-            </div>
-          </section>
         </div>
 
         <aside class="setup-aside">
@@ -132,12 +111,18 @@
             <ul role="list">
               <li>평소 쓰는 ChatGPT와 새 앱을 나란히 열고 각 창에 표시된 계정을 확인하세요.</li>
               <li>새 앱을 닫았다 다시 열어 두 번째 계정이 유지되는지 확인하세요.</li>
+              <li>기존 데스크톱 앱에 결제 링크가 있다면 일반 브라우저 탭에 열리는지, 그 탭에 어떤 계정이 표시되는지 확인하세요.</li>
             </ul>
           </section>
           <section class="sign-in" aria-labelledby="sign-in-title">
             <h3 id="sign-in-title">로그인하는 곳</h3>
-            <p><b>chatgpt.com</b>에서 평소 쓰는 로그인 방법을 사용하세요. 로그인 정보는 각 컴퓨터의 웹 앱이나 브라우저 프로필에 저장돼요.</p>
+            <p><b>chatgpt.com</b>에서 평소 쓰는 로그인 방법을 사용하세요. 로그인 세션은 앱을 설치한 브라우저 프로필에 저장돼요.</p>
           </section>
+          <details id="safari" class="sign-in">
+            <summary>기존 Safari 웹 앱에서 옮기나요?</summary>
+            <p>Chrome에서 두 번째 계정을 확인한 뒤, 이전 Safari 웹 앱을 종료하고 홈 폴더의 응용 프로그램에서 휴지통으로 옮기세요. Safari 웹 앱이 설치돼 있으면 macOS가 외부의 ChatGPT 링크를 그 앱으로 열 수 있어요.</p>
+            <p><a class="source" href="https://support.apple.com/ko-kr/104996">Apple의 Safari 웹 앱 안내</a></p>
+          </details>
         </aside>
       </div>
     </section>
